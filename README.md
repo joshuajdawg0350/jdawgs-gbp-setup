@@ -12,4 +12,4 @@ Need hands in Springfield, MO? Human Hands: https://jdawgsindustries.com/human-h
 
 No ads. We never sell your information.
 
-© J-Dawgs Industries
+© J-Dawgs Industries LLC
